@@ -6,7 +6,7 @@
 
 Manga SixD Lab は、マンガのネームを描くときに、手元のコマから構図の参考を探すためのデスクトップアプリです。コマを六つの観点で分類し、描きたい場面に合わせて条件を加えると、広角的表現と望遠的表現の例を並べて比較できます。選んだコマとその理由は、検索の記録とともに書き出せます。
 
-**配布状況**　macOS（Appleシリコン）版と Windows（x64）版の ZIP は公開準備中です。公開後は [Releases](https://github.com/dhddhfhfehehehd/Manga-SixD-Lab/releases) からお使いの環境に合うものを選べます。アプリの表示言語は日本語と中国語です。
+**ダウンロード**　[macOS（Appleシリコン）](https://github.com/dhddhfhfehehehd/Manga-SixD-Lab/releases/download/v0.2.12/Manga-SixD-Lab-0.2.12-macOS-arm64.zip) · [Windows 10/11（Intel・AMD x64）](https://github.com/dhddhfhfehehehd/Manga-SixD-Lab/releases/download/v0.2.12/Manga-SixD-Lab-0.2.12-win.1-Windows-x64.zip)。アプリの表示言語は日本語と中国語です。
 
 **最初のコマを登録する**
 
@@ -19,7 +19,7 @@ Manga SixD Lab は、マンガのネームを描くときに、手元のコマ�
 
 Manga SixD Lab 是一款供漫画创作者画分镜时查找构图参考的桌面工具。你可以用六个维度标注自己收集的画格，再根据想画的场景逐步筛选，并排比较广角式与望远式表现。选定画格后，可以把选择理由和检索过程一起导出。
 
-**下载状态**　macOS（Apple 芯片）和 Windows（x64）两个 ZIP 包正在准备公开。发布后，可在 [Releases](https://github.com/dhddhfhfehehehd/Manga-SixD-Lab/releases) 选择对应版本。软件界面支持中文和日文。
+**下载**　[macOS（Apple 芯片）](https://github.com/dhddhfhfehehehd/Manga-SixD-Lab/releases/download/v0.2.12/Manga-SixD-Lab-0.2.12-macOS-arm64.zip) · [Windows 10/11（Intel 或 AMD x64）](https://github.com/dhddhfhfehehehd/Manga-SixD-Lab/releases/download/v0.2.12/Manga-SixD-Lab-0.2.12-win.1-Windows-x64.zip)。软件界面支持中文和日文。
 
 **录入第一张参考画格**
 
@@ -32,7 +32,7 @@ Manga SixD Lab 是一款供漫画创作者画分镜时查找构图参考的桌�
 
 Manga SixD Lab helps manga artists find composition references for a storyboard in their own panel collections. Tag panels across six dimensions, add search criteria for the scene you want to draw, and compare wide-angle and telephoto compositions side by side. You can export your reference choices, your reasons for choosing them, and the search history.
 
-**Downloads**　ZIP packages for macOS (Apple silicon) and Windows (x64) are being prepared. Once published, both will be available under [Releases](https://github.com/dhddhfhfehehehd/Manga-SixD-Lab/releases). The app interface is available in Japanese and Chinese.
+**Downloads**　[macOS (Apple silicon)](https://github.com/dhddhfhfehehehd/Manga-SixD-Lab/releases/download/v0.2.12/Manga-SixD-Lab-0.2.12-macOS-arm64.zip) · [Windows 10/11 (Intel or AMD x64)](https://github.com/dhddhfhfehehehd/Manga-SixD-Lab/releases/download/v0.2.12/Manga-SixD-Lab-0.2.12-win.1-Windows-x64.zip). The app interface is available in Japanese and Chinese.
 
 **Add your first panel**
 
